@@ -1,26 +1,18 @@
 ## damilola-elegbede-org
 
-The engineering home of [Damilola Elegbede](https://github.com/damilola-elegbede) — agent infrastructure,
-client sites, and the tooling that runs them. Most repos are private; the main public ones are listed below.
+The engineering home of [Damilola Elegbede](https://github.com/damilola-elegbede): AI agent systems, live platforms
+and the tooling that builds them. The source is private; the case studies show the architecture, the decisions
+and the numbers.
 
-### Public
+**[Read the case studies →](https://damilola.tech/github)**
 
-| Repo | What it is |
-|------|-----------|
-| [claude-config](https://github.com/damilola-elegbede-org/claude-config) | Claude Code skills, hooks, and decision gates, deployed across an agent fleet |
-| [codex-config](https://github.com/damilola-elegbede-org/codex-config) | Versioned Codex configuration — skills, subagents, and settings, mirrored from claude-config |
-| [vscode-config](https://github.com/damilola-elegbede-org/vscode-config) | Portable VS Code setup — apply to any Mac, capture changes back, driven by a Claude skill |
-| [pipedream-automation](https://github.com/damilola-elegbede-org/pipedream-automation) | Pipedream workflows syncing Gmail, Notion, and Google Tasks |
-| [damilola-elegbede-org.github.io](https://github.com/damilola-elegbede-org/damilola-elegbede-org.github.io) | Architecture write-ups for the private projects below |
-
-### Private (architecture write-ups at [damilola-elegbede-org.github.io](https://damilola-elegbede-org.github.io))
-
-| Project | What it is |
-|---------|-----------|
-| [BareClaude](https://damilola-elegbede-org.github.io/bareclaude.html) | Agentic OS — scheduled, budget-capped, audited agents with a human owning merge |
-| [A Lo Cubano Boulder Fest](https://damilola-elegbede-org.github.io/boulderfest.html) | Event platform — ticketing, QR check-in, and wallet passes (Vercel, Turso, Stripe, PayPal) |
-| [Sabor Con Flow](https://damilola-elegbede-org.github.io/scf.html) | Dance studio site — Next.js, moderated testimonials, rate-limited forms — [live](https://www.saborconflowdance.com) |
-| [damilola.tech](https://damilola-elegbede-org.github.io/damilola-tech.html) | Portfolio with an AI chatbot and résumé tooling (fit scoring, tailored résumés) — [live](https://damilola.tech) |
+| Case | What it is |
+| --- | --- |
+| [D's Claude](https://damilola.tech/github/ds-claude.html) | A personal AI operations system, simplified from a 19-agent fleet to plain Claude on 11 scheduled tasks |
+| [A Lo Cubano Boulder Fest](https://damilola.tech/github/boulderfest.html) | Ticketing, two payment rails and door check-in for a live festival |
+| [damilola.tech](https://damilola.tech/github/damilola-tech.html) | An AI résumé pipeline that is not allowed to invent anything |
+| [Sabor Con Flow](https://damilola.tech/github/scf.html) | A dance studio's site, rebuilt from Django to Next.js |
 
 ---
-Contact: [damilola.tech](https://damilola.tech)
+
+Contact: [damilola.tech](https://www.damilola.tech) · [LinkedIn](https://www.linkedin.com/in/damilola-elegbede/)
