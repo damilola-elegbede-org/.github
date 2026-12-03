@@ -8,7 +8,7 @@ and the numbers.
 
 | Case | What it is |
 | --- | --- |
-| [D's Claude](https://damilola.tech/github/ds-claude.html) | A personal AI operations system, simplified from a 19-agent fleet to plain Claude on 11 scheduled tasks |
+| [D's Claude](https://damilola.tech/github/ds-claude.html) | A personal AI operations system, simplified from a 19-agent fleet to plain Claude on 12 scheduled tasks |
 | [A Lo Cubano Boulder Fest](https://damilola.tech/github/boulderfest.html) | Ticketing, two payment rails and door check-in for a live festival |
 | [damilola.tech](https://damilola.tech/github/damilola-tech.html) | An AI résumé pipeline that is not allowed to invent anything |
 | [Sabor Con Flow](https://damilola.tech/github/scf.html) | A dance studio's site, rebuilt from Django to Next.js |
